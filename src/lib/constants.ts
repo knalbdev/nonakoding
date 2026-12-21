@@ -4,6 +4,7 @@
 export const NAV_LINKS = [
   { label: "Beranda", href: "/" },
   { label: "Event", href: "/events" },
+  { label: "Kelas Intensif", href: "/fullstack-vibe-coding-intensive" },
   { label: "Merch", href: "/merch" },
   { label: "Tentang", href: "/about" },
 ];

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Zap, GraduationCap, Mic, Users, Heart, ChevronDown, CheckCircle2 } from "lucide-react";
@@ -41,6 +42,12 @@ export function EventsContent() {
         </Container>
       </section>
 
+      <Container size="narrow">
+        <Link href="/fullstack-vibe-coding-intensive" className="block rounded-2xl bg-pink-dark p-6 text-white hover:bg-stone-900">
+          <strong className="text-2xl">Fullstack Vibe Coding Intensive ↗</strong>
+          <p>2–3 Januari 2027 · 08.00–20.00 WIB · Lihat kelas dan daftar</p>
+        </Link>
+      </Container>
       {/* Accordion */}
       <section className="py-12 md:py-16" aria-label="Daftar program">
         <Container size="narrow">

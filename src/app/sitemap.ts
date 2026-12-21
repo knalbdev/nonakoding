@@ -4,6 +4,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://nonakoding.com";
 
   return [
+    { url: `${baseUrl}/fullstack-vibe-coding-intensive`, priority: 0.9 },
     {
       url: baseUrl,
       lastModified: new Date(),
